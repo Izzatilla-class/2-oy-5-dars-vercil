@@ -1,0 +1,38 @@
+header {
+  background-color: #ff0026;
+  padding-bottom: 26px;
+  padding-top: 26px;
+}
+* {
+  margin: 0%;
+  padding: 0%;
+}
+.continier {
+  width: 1301px;
+  margin-left: auto;
+  margin-right: auto;
+}
+ul {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+}
+.ul {
+  display: inline-block;
+  margin-left: 626px;
+}
+.ul li {
+  display: inline-block;
+  margin: 10px;
+}
+li a {
+  color: aliceblue;
+}
+button {
+  padding: 10px 40px;
+  border-radius: 20px;
+  border: 2px solid white;
+  background-color: transparent;
+  color: aliceblue;
+}
